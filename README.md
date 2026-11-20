@@ -10,7 +10,7 @@ O plano era perfeito: criar uma página toda estilizada com céu, corações e a
 
 A programação funcionou 100%, não deu nenhum bug no código... **o único erro de execução foi na vida real, porque a pessoa recusou!** 🤡
 
-Como bom programador que não desperdiça código limpo, deixei o repositório aberto aqui no GitHub. Se você está precisando fazer um pedido e quer tentar a sorte (espero que tenha mais sucesso que eu!), sinta-se à vontade para clonar, alterar os textos e usar! 🚀
+Como um programador que não desperdiça código limpo, deixei o repositório aberto aqui no GitHub. Se você está precisando fazer um pedido e quer tentar a sorte (espero que tenha mais sucesso que eu!), sinta-se à vontade para clonar, alterar os textos e usar! 🚀
 
 ---
 
